@@ -1,0 +1,28 @@
+{% extends 'shared-ui/base.html' %}
+
+{% block title %}Home | Jobsvai Portal{% endblock %}
+
+{% block content %}
+<section class="bg-gradient-to-r from-jobsvai-navy to-blue-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="inline-block bg-jobsvai-amber text-white text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide mb-4">
+            India's Trusted Recruitment Network
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
+            Find the Right Job. Hire the Right Talent.
+        </h1>
+        <p class="text-blue-100 max-w-2xl mx-auto mb-8 text-base sm:text-lg">
+            Explore thousands of verified openings across IT, Finance, Operations, and Design.
+        </p>
+
+        <!-- Search Box -->
+        <div class="max-w-3xl mx-auto bg-white p-2 rounded-lg shadow-lg flex flex-col sm:flex-row gap-2">
+            <input type="text" placeholder="Job title, skill, or company..." class="flex-1 px-4 py-3 text-slate-800 rounded focus:outline-none">
+            <input type="text" placeholder="City (e.g. Ahmedabad, Bengaluru)" class="flex-1 px-4 py-3 text-slate-800 border-t sm:border-t-0 sm:border-l border-slate-200 focus:outline-none">
+            <button class="bg-jobsvai-teal hover:bg-teal-700 text-white font-semibold px-6 py-3 rounded transition">
+                Search Jobs
+            </button>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,28 +1,131 @@
 {% extends 'shared-ui/base.html' %}
 
-{% block title %}Home | Jobsvai Portal{% endblock %}
-
 {% block content %}
-<section class="bg-gradient-to-r from-jobsvai-navy to-blue-900 text-white py-16">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <span class="inline-block bg-jobsvai-amber text-white text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide mb-4">
-            India's Trusted Recruitment Network
-        </span>
-        <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">
-            Find the Right Job. Hire the Right Talent.
-        </h1>
-        <p class="text-blue-100 max-w-2xl mx-auto mb-8 text-base sm:text-lg">
-            Explore thousands of verified openings across IT, Finance, Operations, and Design.
-        </p>
 
-        <!-- Search Box -->
-        <div class="max-w-3xl mx-auto bg-white p-2 rounded-lg shadow-lg flex flex-col sm:flex-row gap-2">
-            <input type="text" placeholder="Job title, skill, or company..." class="flex-1 px-4 py-3 text-slate-800 rounded focus:outline-none">
-            <input type="text" placeholder="City (e.g. Ahmedabad, Bengaluru)" class="flex-1 px-4 py-3 text-slate-800 border-t sm:border-t-0 sm:border-l border-slate-200 focus:outline-none">
-            <button class="bg-jobsvai-teal hover:bg-teal-700 text-white font-semibold px-6 py-3 rounded transition">
-                Search Jobs
-            </button>
-        </div>
+<section class="relative overflow-hidden py-20 px-4 border-b border-slate-200"
+         style="background: linear-gradient(135deg, #EEF6FF 0%, #F8FAFC 50%, #ECFDF5 100%);">
+
+  <div class="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full"
+       style="background: rgba(13, 148, 136, 0.08); filter: blur(40px);"></div>
+  <div class="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full"
+       style="background: rgba(30, 58, 138, 0.07); filter: blur(40px);"></div>
+
+  <div class="relative max-w-5xl mx-auto text-center">
+
+
+    <span class="inline-block text-white text-xs font-bold tracking-wider uppercase px-4 py-1.5 rounded-full shadow-sm mb-6"
+          style="background-color: #D97706;">
+      India's Trusted Recruitment Network
+    </span>
+
+
+    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight leading-tight mb-4"
+        style="color: #1E3A8A;">
+      Find the Right Job. Hire the Right Talent.
+    </h1>
+
+
+    <p class="text-base md:text-lg max-w-2xl mx-auto mb-10"
+       style="color: #475569;">
+      Explore thousands of verified openings across IT, Finance, Operations, and Design.
+    </p>
+
+
+   <!--  Search  -->
+<form method="GET" action=""
+      class="bg-white rounded-2xl flex items-center max-w-3xl mx-auto"
+      style="padding: 8px 8px 8px 16px; border: 1px solid #E2E8F0; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08); display: flex; flex-wrap: nowrap; align-items: center; gap: 10px;">
+
+
+  <div class="flex items-center flex-1" style="min-width: 0; display: flex; align-items: center;">
+    <svg class="w-5 h-5 mr-2 shrink-0" style="color: #94A3B8; width: 18px; height: 18px; margin-right: 8px; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+    </svg>
+    <input
+      type="text"
+      name="q"
+      placeholder="Job title, skill, or company..."
+      style="width: 100%; border: none; outline: none; background: transparent; padding: 10px 4px; font-size: 14px; color: #1E293B;"
+    />
+  </div>
+
+
+  <div style="width: 1px; height: 28px; background-color: #E2E8F0; flex-shrink: 0;"></div>
+
+
+  <div class="flex items-center flex-1" style="min-width: 0; display: flex; align-items: center;">
+    <svg class="w-5 h-5 mr-2 shrink-0" style="color: #94A3B8; width: 18px; height: 18px; margin-right: 8px; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 11c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm0 0c-4.418 0-8 2.239-8 5v2h16v-2c0-2.761-3.582-5-8-5z"/>
+    </svg>
+    <input
+      type="text"
+      name="location"
+      placeholder="City (e.g. Ahmedabad, Bengaluru)"
+      style="width: 100%; border: none; outline: none; background: transparent; padding: 10px 4px; font-size: 14px; color: #1E293B;"
+    />
+  </div>
+
+  <!--Search Button -->
+  <button
+    type="submit"
+    style="background-color: #0D9488; color: #FFFFFF; font-weight: 600; font-size: 14px; padding: 12px 28px; border-radius: 12px; border: none; cursor: pointer; flex-shrink: 0; white-space: nowrap; transition: background-color 0.2s;"
+    onmouseover="this.style.backgroundColor='#0F766E'"
+    onmouseout="this.style.backgroundColor='#0D9488'"
+  >
+    Search Jobs
+  </button>
+</form>
+
+    <div class="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm" style="color: #475569;">
+      <span class="font-semibold" style="color: #334155;">Popular:</span>
+      <a href="#" class="hover:underline" style="color: #0D9488;">Software Engineer</a>
+      <span style="color: #CBD5E1;">•</span>
+      <a href="#" class="hover:underline" style="color: #0D9488;">Remote Jobs</a>
+      <span style="color: #CBD5E1;">•</span>
+      <a href="#" class="hover:underline" style="color: #0D9488;">Finance</a>
+      <span style="color: #CBD5E1;">•</span>
+      <a href="#" class="hover:underline" style="color: #0D9488;">Digital Marketing</a>
     </div>
+
+
+    <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+      <span class="inline-flex items-center gap-2 bg-white border border-slate-200 text-xs font-semibold px-4 py-1.5 rounded-full shadow-sm"
+            style="color: #334155;">
+        <span class="h-2 w-2 rounded-full" style="background-color: #D97706;"></span>
+        12k+ Active Jobs
+      </span>
+      <span class="inline-flex items-center gap-2 bg-white border border-slate-200 text-xs font-semibold px-4 py-1.5 rounded-full shadow-sm"
+            style="color: #334155;">
+        <span class="h-2 w-2 rounded-full" style="background-color: #0D9488;"></span>
+        Verified Employers
+      </span>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="py-14 px-4" style="background-color: #F8FAFC;">
+  <div class="max-w-5xl mx-auto">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+      <a href="#" class="bg-white border border-slate-200 rounded-xl p-4 flex items-center justify-center shadow-sm hover:shadow-md transition">
+        <span class="font-semibold text-sm" style="color: #1E293B;">IT & Software</span>
+      </a>
+
+      <a href="#" class="bg-white border border-slate-200 rounded-xl p-4 flex items-center justify-center shadow-sm hover:shadow-md transition">
+        <span class="font-semibold text-sm" style="color: #1E293B;">Finance & Accounts</span>
+      </a>
+
+      <a href="#" class="bg-white border border-slate-200 rounded-xl p-4 flex items-center justify-center shadow-sm hover:shadow-md transition">
+        <span class="font-semibold text-sm" style="color: #1E293B;">Sales & Marketing</span>
+      </a>
+
+      <a href="#" class="bg-white border border-slate-200 rounded-xl p-4 flex items-center justify-center shadow-sm hover:shadow-md transition">
+        <span class="font-semibold text-sm" style="color: #1E293B;">Design & Creative</span>
+      </a>
+
+    </div>
+  </div>
 </section>
 {% endblock %}
